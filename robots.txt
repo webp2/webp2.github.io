@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: webp2.github.io
